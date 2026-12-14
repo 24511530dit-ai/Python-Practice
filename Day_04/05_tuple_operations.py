@@ -1,0 +1,6 @@
+tup = ("pune", "mumbai", "nagpur", "nashik", "aurangabad")
+print(tup)
+print(tup[0])
+print(tup[4])
+print(len(tup))
+print(tup.count("pune"))
