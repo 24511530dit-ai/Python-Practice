@@ -1,0 +1,2 @@
+Python supports different file modes.
+We can read and write files using Python.
