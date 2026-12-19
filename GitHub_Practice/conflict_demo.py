@@ -1,3 +1,3 @@
-message = "Original version"
+message = "Version from main branch"
 
 print(message)
