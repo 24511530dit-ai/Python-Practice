@@ -1,3 +1,3 @@
-message = "Version from main branch"
+message = "Final resolved version"
 
 print(message)
