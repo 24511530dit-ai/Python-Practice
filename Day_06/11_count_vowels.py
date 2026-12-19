@@ -8,4 +8,4 @@ def count_vowels(text):
 
 text = input("Enter a string: ")
 vowel_count = count_vowels(text)
-print(f"The number of vowels in the string is: {vowel_count}")
+print(f"The number of vowels in the string is: {vowel_count}") 
